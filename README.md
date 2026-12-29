@@ -155,7 +155,7 @@ npm run test:cov
 
 ## Licencia
 
-Este proyecto está bajo la Licencia MIT.
+Este proyecto está bajo la [licencia MIT](LICENSE).
 
 ## Contacto
 
